@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TERMINAL VELOCITY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="scanlines"></div>
+
+    <main class="app-container">
+        <header class="top-nav">
+            <div class="status-group">
+                <div class="led"></div>
+                <span>UPLINK: ACTIVE</span>
+            </div>
+            <div class="stats">
+                <span id="wpm">0</span> WPM | <span id="accuracy">100</span>% ACC
+            </div>
+        </header>
+
+        <section id="game-area" class="terminal">
+            <div id="narrative" class="flavor-text"></div>
+            <div id="text-display" class="code-target"></div>
+            <input type="text" id="input-field" inputmode="text" autocomplete="off" autocapitalize="off"
+                spellcheck="false">
+        </section>
+
+        <div class="mobile-tap-zone" id="mobile-trigger">
+            TAP TO ENGAGE NEURAL LINK
+        </div>
+    </main>
+
+    <div id="level-overlay" class="hidden">
+        <div class="overlay-content">
+            <h1 style="color: var(--n-red);">INJECTION SUCCESS</h1>
+            <p id="final-stats"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
